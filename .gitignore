@@ -1,0 +1,66 @@
+# -----------------------------
+# Mini-SIEM (Python / Flask)
+# -----------------------------
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache / compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Flask / app runtime files
+instance/
+*.pid
+
+# Environment variables / secrets
+.env
+.env.*
+*.env
+
+# Logs
+*.log
+logs/
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editors / IDEs
+.vscode/
+.idea/
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Test / coverage cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Jupyter (if any)
+.ipynb_checkpoints/
+
+# Large datasets / generated data
+data/
+datasets/
+outputs/
+exports/
+uploads/
+
+# SQLite / local DB files (uncomment if you use local DB and don't want to upload it)
+# *.db
+# *.sqlite
+# *.sqlite3
+
+# Node (only if you have frontend tooling in same repo)
+node_modules/
+
+# Keep sample/example data if you create it
+# (example: sample_data/ can be uploaded)
